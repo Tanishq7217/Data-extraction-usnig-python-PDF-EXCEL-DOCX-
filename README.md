@@ -13,9 +13,9 @@ Features
 - Handles multiple files in a folder
 
 Project Structure
-main.py → main script
-files/ → input files
-output.csv → extracted data
+-main.py → main script
+-files/ → input files
+-output.csv → extracted data
 
 How to Run
 
